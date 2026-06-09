@@ -1,0 +1,12 @@
+﻿target/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.zip
+*.pdf
+.env
+.idea/
+.vscode/
+.DS_Store
